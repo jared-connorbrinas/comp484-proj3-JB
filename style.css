@@ -186,3 +186,18 @@ body {
     color: white;
     background-color: #E95D0F;
 }
+
+/* Live feedback and performance information */
+.test-wrapper { transition: border-color .15s ease; }
+.test-wrapper[data-state="correct"] { border-color: #1683d8; }
+.test-wrapper[data-state="incorrect"] { border-color: #d94c32; }
+.test-wrapper[data-state="complete"] { border-color: #27834c; }
+.test-wrapper textarea { min-width: 0; padding: .65em; resize: vertical; }
+.metrics { display: flex; gap: 2em; }
+.metrics p { margin: .8em 0 0; }
+#status { margin: .5em 0 1em; }
+.scores { background: #ededed; padding: 1em; border-radius: 10px; }
+.scores h2 { margin: 0; font-size: 1.25em; }
+.scores ol { margin-bottom: 0; padding-left: 1.5em; }
+#reset { cursor: pointer; }
+@media (max-width: 480px) { .test-area { padding: 0 1em; } .timer { font-size: 2.4em; } }

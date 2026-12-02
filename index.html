@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Timed Typing Test App</title>
-    <script src="script.js" async></script>
-    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i,900,900i" type="text/css" media="all">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i,900,900i" type="text/css" media="all">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -24,7 +24,7 @@
             </div><!-- #origin-text -->
 
             <div class="test-wrapper">
-                <textarea id="test-area" name="textarea" rows="6" placeholder="The clock starts when you start typing."></textarea>
+                <textarea id="test-area" name="textarea" rows="6" aria-label="Type the displayed paragraph" spellcheck="false" autocorrect="off" autocapitalize="off" placeholder="The clock starts when you start typing."></textarea>
             </div><!-- .test-wrapper -->
 
             <div class="meta">
@@ -34,6 +34,9 @@
 
                 <button id="reset">Start over</button>
             </div><!-- .meta -->
+            <div class="metrics"><p>WPM: <strong id="wpm">0</strong></p><p>Errors: <strong id="errors">0</strong></p></div>
+            <p id="status" role="status">Ready to type.</p>
+            <section class="scores"><h2>Top Three Fastest Scores</h2><ol id="scores"></ol></section>
         </section><!-- .test-area -->
     </main>
 
