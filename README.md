@@ -2,7 +2,7 @@
 
 A browser-based typing speed test built with HTML, CSS, and JavaScript.
 
-**GitHub Pages:** Replace this line with your published GitHub Pages URL before submitting.
+**GitHub Pages:** https://jared-connorbrinas.github.io/comp484-proj3-JB/
 
 ## Features
 - Minute, second, and hundredths timer that starts on input and stops on an exact match.
@@ -19,6 +19,3 @@ Open `index.html` in a browser, or serve the folder with a local web server. Typ
 - `index.html`: Page structure
 - `style.css`: Layout and visual feedback
 - `script.js`: Timer, validation, metrics, randomization, and score persistence
-
-## Publish
-Upload these four files to a GitHub repository. Under Settings > Pages, select Deploy from a branch, then main and / (root). Once published, copy the live URL into this README. Submit the repository URL in Canvas.
